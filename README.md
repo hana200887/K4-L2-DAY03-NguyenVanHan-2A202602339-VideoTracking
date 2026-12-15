@@ -100,9 +100,9 @@ model trước khi bạn khóa bản độc lập.
 
 1. Fork repo này sang tài khoản GitHub cá nhân nếu bạn cần commit/nộp bài từ GitHub.
 2. Tải [notebook](notebooks/day3_tracking_yolo_bytetrack.ipynb) về máy.
-3. Mở [Google Colab](https://colab.research.google.com/) → **File → Upload notebook**.
+3. Mở [Google Colab](https://hana200887.github.io) → **File → Upload notebook**.
 4. Trong Cell 1, đặt `REPO_URL` là URL Git thô của repo cá nhân, ví dụ
-   `https://github.com/ten-cua-ban/K4-L2-L3-DAY03-HoVaTen-MSSV-VideoTracking.git`.
+   `https://hana200887.github.io`.
    Không dán link ở dạng `[tên](URL)`.
 5. Chạy Cell 1; đúng khi in ra `ROOT = .../Day3-Lab`. Sau đó chạy các cell theo thứ tự.
 
